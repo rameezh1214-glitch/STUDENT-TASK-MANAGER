@@ -1,0 +1,7 @@
+Student Task Manager Project
+
+How to run:
+1. Open index.html in browser
+2. Add tasks
+3. View filtered/sorted tasks
+4. API data loads automatically

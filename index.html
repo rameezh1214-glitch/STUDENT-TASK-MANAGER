@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Student Task Manager</h1>
+    </header>
+
+    <main>
+        <!-- Task Form -->
+        <section id="form-section">
+            <form id="task-form">
+                <input type="text" id="taskName" placeholder="Assignment Name" required>
+                
+                <select id="subject" required>
+                    <option value="">Select Subject</option>
+                    <option value="Web Technologies">Web Technologies</option>
+                    <option value="Data Structures">Data Structures</option>
+                    <option value="Database Systems">Database Systems</option>
+                </select>
+
+                <input type="date" id="dueDate" required>
+                <button type="submit" id="add-btn">Add Task</button>
+            </form>
+        </section>
+
+        <!-- Controls -->
+        <section id="controls">
+            <select id="filterSubject">
+                <option value="All">All Subjects</option>
+                <option value="Web Technologies">Web Technologies</option>
+                <option value="Data Structures">Data Structures</option>
+                <option value="Database Systems">Database Systems</option>
+            </select>
+            <button id="sortDate">Sort by Date</button>
+        </section>
+
+        <!-- Task List Display -->
+        <section id="display-section">
+            <h2>Your Tasks</h2>
+            <table id="task-table">
+                <thead>
+                    <tr>
+                        <th>Task Name</th>
+                        <th>Subject</th>
+                        <th>Due Date</th>
+                    </tr>
+                </thead>
+                <tbody id="task-body"></tbody>
+            </table>
+        </section>
+
+        <section id="api-section">
+            <h2>External API Tasks</h2>
+            <div id="api-output"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
